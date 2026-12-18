@@ -1,0 +1,8 @@
+{
+  "name": "og-koku-server",
+  "version": "1.0.0",
+  "description": "OG KOKU invite-only messenger server (zero dependency)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
